@@ -145,6 +145,7 @@ class TestAccountProfileApi:
     def test_get_profile_success(self, app: Flask):
         api = AccountProfileApi()
         method = inspect.unwrap(api.get)
+
         user = make_account()
         request_context = RequestContext(
             request_id="request-1",
